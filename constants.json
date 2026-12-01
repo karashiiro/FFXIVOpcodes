@@ -1,12 +1,12 @@
 {
   "Global": {
-    "InventoryOperationBaseValue": 325
+    "InventoryOperationBaseValue": 621
   },
   "CN": {
-    "InventoryOperationBaseValue": 325
+    "InventoryOperationBaseValue": 621
   },
   "KR": {
-    "InventoryOperationBaseValue": 325
+    "InventoryOperationBaseValue": 621
   },
   "TW": {
     "InventoryOperationBaseValue": 362
