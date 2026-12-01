@@ -5,11 +5,11 @@ namespace FFXIVConstants
 {
     public static class CN
     {
-        public const string Version = "7.58";
+        public const string Version = "7.58h";
 
         public static Dictionary<string, object> Constants = new Dictionary<string, object>
         {
-            { "InventoryOperationBaseValue", 0x013E+7 },
+            { "InventoryOperationBaseValue", 0x0266+7 },
         };
     }
 }
